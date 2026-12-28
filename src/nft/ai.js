@@ -1,4 +1,4 @@
-// The AI analyst's assessment of an NFT collection (Claude Sonnet 5.5 served by NEAR AI, like the token analysis). Run only on request:
+// The AI analyst's assessment of an NFT collection (Claude Sonnet 5.6 served by NEAR AI, like the token analysis). Run only on request:
 // the first run writes the assessment from the whole analysis; later runs update it from what changed since the previous run.
 // Latest in nft_analyses.ai (with its evidence snapshot); every run kept in analysis_runs (see analysis/ai.js saveRun).
 import { col } from '../db.js';

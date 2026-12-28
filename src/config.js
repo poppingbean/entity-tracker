@@ -38,8 +38,8 @@ export const config = {
     // scanner analyst and group reviews: Claude Haiku 5.5 served by NEAR AI (fast, many calls); the token analysis write-up uses analysisModel
     model: process.env.NEAR_AI_MODEL || 'anthropic/claude-haiku-5-5',
     timeoutMs: num(process.env.NEAR_AI_TIMEOUT_SECONDS, 120) * 1000,
-    // token analysis write-ups: Claude Sonnet 5.5 served by NEAR AI (group reviews keep `model`); streamed, so a long answer is not cut at 300 s
-    analysisModel: process.env.NEAR_AI_ANALYSIS_MODEL || 'anthropic/claude-sonnet-5-5',
+    // token analysis write-ups: Claude Sonnet 5.6 served by NEAR AI (group reviews keep `model`); streamed, so a long answer is not cut at 300 s
+    analysisModel: process.env.NEAR_AI_ANALYSIS_MODEL || 'anthropic/claude-sonnet-5-6',
     // operator mode: every AI request is written to <dir>/requests and answered by a person (or an assistant working for them) in
     // <dir>/answers; nothing goes to NEAR AI and no daily budget is spent. For one-off CLI runs while NEAR AI is out (cli.js operator-ai)
     operatorDir: process.env.NEAR_AI_OPERATOR_DIR || '',
@@ -189,7 +189,7 @@ export const config = {
     // wallet group; exchanges and services cut the path) gets a medium finding: at most a "caution", never a block. 0 = off
     neighbourHops: num(process.env.FIREWALL_NEIGHBOUR_HOPS, 2),
     // the explanation a person reads before signing: few calls, so the stronger model (it notices an "ok" transaction that does not add up)
-    explainModel: process.env.FIREWALL_EXPLAIN_MODEL || process.env.NEAR_AI_ANALYSIS_MODEL || 'anthropic/claude-sonnet-5-5',
+    explainModel: process.env.FIREWALL_EXPLAIN_MODEL || process.env.NEAR_AI_ANALYSIS_MODEL || 'anthropic/claude-sonnet-5-6',
   },
   alerts: {
     enabled: process.env.ALERTS_ENABLED !== 'false',

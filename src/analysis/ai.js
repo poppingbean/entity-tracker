@@ -1,4 +1,4 @@
-// The AI analyst's written assessment of a token analysis (Claude Sonnet 5.5 served by NEAR AI). Run only when someone asks for it.
+// The AI analyst's written assessment of a token analysis (Claude Sonnet 5.6 served by NEAR AI). Run only when someone asks for it.
 // The first run writes the assessment from the whole analysis; every later run updates it from what changed since the previous run
 // (new trades, price, the creator, holders, early buyers and groups selling, risk flags), the way the hand-written reports add
 // "Update" sections instead of starting over. The latest is `ai` in `analyses` (with the evidence it was built from, to diff the next run
